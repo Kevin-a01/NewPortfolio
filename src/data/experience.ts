@@ -49,7 +49,7 @@ export type DocumentItem = {
 export const documents: DocumentItem[] = [
   {
     id: "cv",
-    title: { en: "Curriculum vitae", sv: "Mitt CV" },
+    title: { en: "My Resumé", sv: "Mitt CV" },
     description: {
       en: "My experience, education and technical skills. In Swedish.",
       sv: "Min erfarenhet, utbildning och tekniska kompetens.",
