@@ -11,7 +11,10 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     period: { en: "Feb 2026 – May 2026", sv: "Feb 2026 – Maj 2026" },
-    title: { en: "Developer intern (LIA)", sv: "Utvecklare (LIA)" },
+    title: {
+      en: "Fullstack-developer intern (LIA)",
+      sv: "Fullstack-utvecklare (LIA)",
+    },
     organization: "Svensk Media Partner",
     location: "Halmstad",
     description: {
